@@ -1,5 +1,5 @@
 # Vizsgaremek-2026-2027
-Takács Imre
+[Takács Imre](https://github.com/Demonz0/Vizsgaremek-2026-2027)
 # Költöztető- és fuvarszervező alkalmazás – Vizsgaremek-tervezet
 # 1. A projekt bemutatása
 

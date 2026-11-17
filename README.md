@@ -1,6 +1,6 @@
 # Vizsgaremek-2026-2027
 [Takács Imre](https://github.com/Demonz0/Vizsgaremek-2026-2027)
-# Költöztető- és fuvarszervező alkalmazás – Vizsgaremek-tervezet
+# # Költöztető alkalmazás – Vizsgaremek-tervezet
 # 1. A projekt bemutatása
 
 A vizsgaremek célja egy költöztető- és fuvarszervező webalkalmazás megtervezése és megvalósítása, amely megkönnyíti a költöztetéssel és áruszállítással foglalkozó vállalkozások mindennapi adminisztrációját. A rendszer egy központi felületen teszi lehetővé a megrendelések kezelését, a fuvarok megszervezését, a járművek és sofőrök beosztását, valamint a szállítási folyamatok nyomon követését.

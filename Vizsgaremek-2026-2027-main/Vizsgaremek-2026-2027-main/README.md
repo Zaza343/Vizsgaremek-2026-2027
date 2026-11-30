@@ -49,4 +49,4 @@ A projekt eredményeként egy átlátható, könnyen használható és bővíthe
 
 Az adatbázis tábláinak kapcsolatait az alábbi ábra szemlélteti.
 
-![Adatbázis adatmodell](C:\Users\Zaza\Desktop\vizsgaremek\docs\images)
+![Adatbázis adatmodell](Vizsgaremek-2026-2027-main\Vizsgaremek-2026-2027-main\docs\images)

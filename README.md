@@ -43,3 +43,10 @@ A projekt eredményeként egy átlátható, könnyen használható és bővíthe
 | Díjszabás | Szolgáltatások alapdíjának, kilométerdíjának és munkaerődíjának kezelése, várható szállítási költség kiszámítása |
 | Értékelések | Teljesített megrendelések értékelése, pontszámok és szöveges vélemények rögzítése |
 | Statisztika | Megrendelések száma, teljesített fuvarok, bevételek és ügyfélértékelések összesítése |
+
+
+## Adatmodell
+
+Az adatbázis tábláinak kapcsolatait az alábbi ábra szemlélteti.
+
+![Adatbázis adatmodell](vizsgaremek\docs\images)
